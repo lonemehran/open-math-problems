@@ -27,26 +27,26 @@
 <text x="714.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Navier–Stokes regularity</text>
 <rect x="823" y="152" width="157" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="901.5" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Yang–Mills mass gap</text>
-<rect x="988" y="152" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="1008.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">abc</text>
-<rect x="1036" y="152" width="222" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="1147.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Prime k-tuples (twin primes)</text>
-<rect x="162" y="190" width="147" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="235.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Smooth 4D Poincaré</text>
-<rect x="317" y="190" width="75" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="354.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Schanuel</text>
-<rect x="400" y="190" width="112" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="456.0" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Bombieri–Lang</text>
-<rect x="520" y="190" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="590.0" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">One-way functions</text>
-<rect x="668" y="190" width="209" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="772.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Fontaine–Mazur + Bloch–Kato</text>
-<rect x="885" y="190" width="123" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="946.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Borel &amp; Novikov</text>
-<rect x="1016" y="190" width="133" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="1082.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Hilbert's 16th</text>
-<rect x="162" y="228" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="232.0" y="244.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Cosmic censorship</text>
+<rect x="988" y="152" width="57" height="30" rx="6" fill="#2b2b31" stroke="#22c55e" stroke-width="2"/>
+<text x="1016.5" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✓ abc</text>
+<rect x="162" y="190" width="222" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="273.0" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Prime k-tuples (twin primes)</text>
+<rect x="392" y="190" width="164" height="30" rx="6" fill="#2b2b31" stroke="#22c55e" stroke-width="2"/>
+<text x="474.0" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✓ Smooth 4D Poincaré</text>
+<rect x="564" y="190" width="92" height="30" rx="6" fill="#2b2b31" stroke="#22c55e" stroke-width="2"/>
+<text x="610.0" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✓ Schanuel</text>
+<rect x="664" y="190" width="129" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="728.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Bombieri–Lang</text>
+<rect x="801" y="190" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="871.0" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">One-way functions</text>
+<rect x="949" y="190" width="209" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="1053.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Fontaine–Mazur + Bloch–Kato</text>
+<rect x="162" y="228" width="123" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="223.5" y="244.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Borel &amp; Novikov</text>
+<rect x="293" y="228" width="133" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="359.5" y="244.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Hilbert's 16th</text>
+<rect x="434" y="228" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="504.0" y="244.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Cosmic censorship</text>
 <rect x="0" y="274" width="150" height="166" fill="#ffdf80"/>
 <rect x="152" y="274" width="1128" height="166" fill="#1e1e22"/>
 <text x="75.0" y="355.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">B</text>
@@ -55,18 +55,18 @@
 <text x="199.5" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Goldbach</text>
 <rect x="245" y="284" width="92" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
 <text x="291.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Lindelöf</text>
-<rect x="345" y="284" width="95" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="392.5" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Zilber–Pink</text>
-<rect x="448" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="506.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Inverse Galois</text>
-<rect x="572" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="644.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Section conjecture</text>
-<rect x="724" y="284" width="102" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="775.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Slice-ribbon</text>
-<rect x="834" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="906.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">L-space conjecture</text>
-<rect x="986" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="1044.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">4D Schoenflies</text>
+<rect x="345" y="284" width="112" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="401.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Zilber–Pink</text>
+<rect x="465" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="523.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Inverse Galois</text>
+<rect x="589" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="661.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Section conjecture</text>
+<rect x="741" y="284" width="102" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="792.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Slice-ribbon</text>
+<rect x="851" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="923.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">L-space conjecture</text>
+<rect x="1003" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="1061.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">4D Schoenflies</text>
 <rect x="162" y="322" width="204" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="264.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Mirror symmetry (SYZ/HMS)</text>
 <rect x="374" y="322" width="95" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
@@ -158,7 +158,7 @@
 <text x="75.0" y="649.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">🪦</text>
 <text x="75.0" y="671.0" fill="#18181b" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Pre-list &amp; off-list</text>
 <rect x="162" y="616" width="256" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="290.0" y="632.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ openai/math ×722 ('26, pending)</text>
+<text x="290.0" y="632.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ openai/math ×748 ('26, pending)</text>
 <rect x="426" y="616" width="181" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="516.5" y="632.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Astra batch ×10 ('26 🤖)</text>
 <rect x="615" y="616" width="209" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>

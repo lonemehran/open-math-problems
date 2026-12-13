@@ -6,11 +6,11 @@ TIERS = [
      ["✓ Riemann Hypothesis", "P vs NP", "Langlands program"]),
     ("A", "#ffbf7f", "Field-defining",
      ["Birch–Swinnerton-Dyer", "Hodge", "Tate + Standard Conjectures", "✱ Navier–Stokes regularity",
-      "Yang–Mills mass gap", "abc", "Prime k-tuples (twin primes)", "Smooth 4D Poincaré",
-      "Schanuel", "Bombieri–Lang", "One-way functions", "Fontaine–Mazur + Bloch–Kato",
+      "Yang–Mills mass gap", "✓ abc", "Prime k-tuples (twin primes)", "✓ Smooth 4D Poincaré",
+      "✓ Schanuel", "✱ Bombieri–Lang", "One-way functions", "Fontaine–Mazur + Bloch–Kato",
       "Borel & Novikov", "✱ Hilbert's 16th", "Cosmic censorship"]),
     ("B", "#ffdf80", "Major within their fields",
-     ["Goldbach", "✱ Lindelöf", "Zilber–Pink", "Inverse Galois", "Section conjecture",
+     ["Goldbach", "✱ Lindelöf", "✱ Zilber–Pink", "Inverse Galois", "Section conjecture",
       "Slice-ribbon", "L-space conjecture", "4D Schoenflies", "Mirror symmetry (SYZ/HMS)",
       "Restriction", "✱ Invariant subspace", "Soliton resolution", "✱ Kaplansky", "✱ Thompson's F amenable?",
       "✱ Hadwiger", "✱ Erdős APs", "✱ Sunflower", "Hadwiger–Nelson", "Inscribed square",
@@ -23,7 +23,7 @@ TIERS = [
     ("☠", "#b78aff", "Cursed: fame ≫ tractability",
      ["Collatz", "3×3 magic square of squares", "Perfect cuboid", "Brocard"]),
     ("🪦", "#9a9a9a", "Pre-list & off-list",
-     ["✱ openai/math ×722 ('26, pending)", "Astra batch ×10 ('26 🤖)", "Jacobian conjecture ('26 ⭐)", "3D Kakeya ('25)", "Slicing problem ('25)", "Kervaire 126 ('24)",
+     ["✱ openai/math ×748 ('26, pending)", "Astra batch ×10 ('26 🤖)", "Jacobian conjecture ('26 ⭐)", "3D Kakeya ('25)", "Slicing problem ('25)", "Kervaire 126 ('24)",
       "Moving sofa ('24)", "McKay ('24)", "PFR ('23)", "Aperiodic monotile ('23)", "+more ↓"]),
 ]
 
